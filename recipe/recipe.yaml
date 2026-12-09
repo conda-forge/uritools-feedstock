@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.0.2"
+  version: "7.0.3"
 
 package:
   name: uritools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/u/uritools/uritools-${{ version }}.tar.gz
-  sha256: ca863bd6e5182238cb300bd2760be2d3b14216b7dec6bdd212ab668e957b09f1
+  sha256: 4b3583376a3c050028ff618130f6d9aa5a4a53326a0642c9c1dad851dd82bfb4
 
 build:
   number: 0
